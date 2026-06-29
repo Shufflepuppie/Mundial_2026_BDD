@@ -189,28 +189,29 @@ GO
 
 -- CONSULTAS DE PRUEBA 
 
--- Tabla de posiciones Grupo E y J:
--- SELECT * FROM vw_TablaGrupos
--- WHERE Grupo IN ('Grupo E', 'Grupo J')
--- ORDER BY Grupo, Pts DESC, DG DESC, GF DESC;
+--Tabla de posiciones Grupo E y J:
+SELECT * FROM vw_TablaGrupos
+WHERE Grupo IN ('Grupo E', 'Grupo J')
+ORDER BY Grupo, Puntos DESC, DatosGoles DESC, GolesFavor DESC;
 
--- Todos los resultados jugados:
--- SELECT * FROM vw_ResultadosPartidos
--- ORDER BY Fecha;
+--Todos los resultados jugados:
+SELECT * FROM vw_ResultadosPartidos
+ORDER BY Fecha;
 
--- Ranking goleador de equipos:
--- SELECT * FROM vw_GoleadoresEquipos
--- ORDER BY TotalGoles DESC;
+--Ranking goleador de equipos:
+SELECT * FROM vw_GoleadoresEquipos
+ORDER BY TotalGoles DESC;
 
--- Fixture completo:
--- SELECT * FROM vw_Fixture
--- ORDER BY Fecha, Hora;
+--Fixture completo:
+SELECT * FROM vw_Fixture
+ORDER BY Fecha, Hora;
 
--- Partidos de la Fase de Grupos:
--- SELECT * FROM vw_PartidosPorFase
--- WHERE Fase = 'Fase de Grupos'
--- ORDER BY Fecha;
+--Partidos de la Fase de Grupos:
+SELECT * FROM vw_PartidosPorFase
+WHERE Fase = 'Fase de Grupos'
+ORDER BY Fecha;
 
--- Árbitros del partido Argentina vs Jordania (idPartido = 7):
--- SELECT * FROM vw_ArbitrosPorPartido
--- WHERE IdPartido = 7;
+--Árbitros del partido Argentina vs Jordania (idPartido = 7):
+SELECT * FROM vw_ArbitrosPorPartido
+WHERE IdPartido = 7;
+
